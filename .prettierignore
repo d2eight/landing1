@@ -1,0 +1,7 @@
+dist
+build
+.nuxt
+.cache
+node_modules
+package-lock.json
+
