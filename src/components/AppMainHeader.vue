@@ -8,7 +8,7 @@ const {
 }>();
 </script>
 <template>
-  <div class="flex-box-between">
+  <div class="app-main-header flex-box-between">
     <h1 class="title">
       {{ title }}
     </h1>

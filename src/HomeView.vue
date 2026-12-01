@@ -4,6 +4,7 @@ import AppButton from './components/AppButton.vue';
 import AppClientSatisfaction from './components/AppClientSatisfaction.vue';
 import AppBlurredCards from './components/AppBlurredCards.vue';
 import AppMainHeader from './components/AppMainHeader.vue';
+import AppAboutSection from './components/AppAboutSection.vue';
 </script>
 <template>
   <section id="hero">
@@ -27,14 +28,18 @@ import AppMainHeader from './components/AppMainHeader.vue';
   <section id="main">
     <div class="main-container">
       <div class="content-wrapper">
-        <section id="home">
-          <AppMainHeader />
-        </section>
+        <!--        <section id="home">-->
+        <!--          <div class="home-container">-->
+        <!--            <AppMainHeader />-->
+        <!--            <AppHomeTab />-->
+        <!--          </div>-->
+        <!--        </section>-->
         <section id="about">
           <AppMainHeader
             title="Building Bridges to Business Success"
             description="theme focused on creating seamless connections between ideas, innovation, and impactful results. It highlights."
           />
+          <AppAboutSection />
         </section>
         <section id="page">
           <AppMainHeader
@@ -48,8 +53,8 @@ import AppMainHeader from './components/AppMainHeader.vue';
             description="With a professional and client-focused design, this theme highlights collaboration, innovation, and a commitment to excellence."
           />
         </section>
-        <section id="blog">1123</section>
-        <section id="testimonials">1123</section>
+        <section id="blog" />
+        <section id="testimonials" />
       </div>
     </div>
   </section>
@@ -58,6 +63,9 @@ import AppMainHeader from './components/AppMainHeader.vue';
 .hero-container .content-wrapper {
   max-width: 900px;
   margin: unset;
+}
+.home-container {
+  padding:;
 }
 .hero-container .content-wrapper .flex-box-default {
   align-items: flex-start;

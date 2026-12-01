@@ -24,7 +24,7 @@ const props = withDefaults(
 
 <template>
   <ul class="app-blurred-card blurred-default flex-box-default">
-    <li v-for="(item, index) in props.items" :key="index" class="flex-box-col">
+    <li v-for="(item, index) in props.items" :key="index" class="num-block">
       <span class="number-title">{{ item.title }}</span>
       <span class="description">{{ item.description }}</span>
     </li>
@@ -36,8 +36,5 @@ const props = withDefaults(
   width: fit-content;
   padding: 50px 55px;
   border-radius: 30px;
-}
-.app-blurred-card .flex-box-col {
-  align-items: flex-start;
 }
 </style>
