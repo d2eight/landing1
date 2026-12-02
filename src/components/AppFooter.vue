@@ -1,5 +1,9 @@
 <script setup lang="ts">
 import AppButton from './AppButton.vue';
+import twitterIcon from '../assets/twitter.svg';
+import dribbleIcon from '../assets/dribble.svg';
+import instIcon from '../assets/inst.svg';
+import behanceIcon from '../assets/behance.svg';
 
 interface LinkGroup {
   title: string;
@@ -39,10 +43,10 @@ const props = withDefaults(
       },
     ],
     socials: () => [
-      { name: 'Dribbble' },
-      { name: 'Behance' },
-      { name: 'Instagram' },
-      { name: 'Twitter' },
+      { name: 'Dribbble', icon: dribbleIcon },
+      { name: 'Behance', icon: behanceIcon },
+      { name: 'Instagram', icon: instIcon },
+      { name: 'Twitter', icon: twitterIcon },
     ],
   }
 );
@@ -60,7 +64,7 @@ const props = withDefaults(
               type="email"
               placeholder="your email here"
             />
-            <AppButton type="submit">Subscribe</AppButton>
+            <AppButton type="submit"> Subscribe </AppButton>
           </div>
         </form>
         <ul class="socials flex-box-default">

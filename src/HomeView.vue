@@ -17,7 +17,7 @@ import AppHeroSection from './components/AppHeroSection.vue';
         <section id="home">
           <div class="home-container">
             <AppMainHeader />
-            <AppHomeTab />
+            <!--            <AppHomeTab />-->
           </div>
         </section>
         <section id="about">
