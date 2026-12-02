@@ -6,6 +6,7 @@
 
 <style scoped>
 .app-button {
+  cursor: pointer;
   padding: 18px 27px;
   font-size: 16px;
   color: #ffffff;
