@@ -8,14 +8,12 @@ const {
   position,
   rating = 5,
   comments = 0,
-  avatar = '',
 } = defineProps<{
   text: string;
   name: string;
   position: string;
   rating?: number;
   comments?: number;
-  avatar?: string;
 }>();
 </script>
 <template>
@@ -30,11 +28,14 @@ const {
     </p>
     <div class="card-bottom flex-box-between">
       <div class="author flex-box-default">
-        <img v-if="avatar" class="author-avatar" :src="avatar" :alt="name" />
-        <div v-else class="author-avatar" />
+        <img src="../assets/author.png" alt="Author" />
         <AppAuthor>
-          <template #name>{{ name }}</template>
-          <template #position>{{ position }}</template>
+          <template #name>
+            {{ name }}
+          </template>
+          <template #position>
+            {{ position }}
+          </template>
         </AppAuthor>
       </div>
       <div class="comments flex-box-default">
@@ -64,13 +65,6 @@ const {
 }
 .author {
   gap: 20px;
-}
-.author-avatar {
-  width: 50px;
-  height: 50px;
-  border-radius: 100px;
-  background: #c4c4c4;
-  object-fit: cover;
 }
 .comments {
   gap: 10px;
