@@ -163,4 +163,34 @@ const props = withDefaults(
 .footer-about img {
   margin-bottom: 25px;
 }
+@media (max-width: 1200px) {
+  .app-footer .content-wrapper {
+    flex-wrap: wrap;
+    gap: 60px;
+  }
+}
+@media (max-width: 768px) {
+  .app-footer {
+    padding: 60px 0;
+  }
+  .app-footer .content-wrapper {
+    flex-direction: column;
+  }
+  .newsletter-form .flex-box-default {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .newsletter-form input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .footer-links {
+    gap: 60px;
+  }
+  .footer-about {
+    max-width: none;
+    gap: 30px;
+  }
+}
 </style>

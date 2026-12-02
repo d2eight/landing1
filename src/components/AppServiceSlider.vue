@@ -172,4 +172,26 @@ const next = () => {
   max-width: 320px;
   margin-bottom: 100px;
 }
+@media (max-width: 1200px) {
+  .slider-track {
+    gap: 30px;
+  }
+  .slider-card {
+    padding: 30px;
+  }
+}
+@media (max-width: 992px) {
+  .slider-header {
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  .slider-track {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .slider-card .description {
+    margin-bottom: 40px;
+  }
+}
 </style>

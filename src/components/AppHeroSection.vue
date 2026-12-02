@@ -48,4 +48,16 @@ import AppHeroFloatingCards from './AppHeroFloatingCards.vue';
 .quote {
   margin-bottom: 45px;
 }
+@media (max-width: 768px) {
+  .hero-container .title {
+    margin-bottom: 40px;
+  }
+  .hero-container .content-wrapper .flex-box-default {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .hero-container .app-client-satisfaction {
+    margin-bottom: 40px;
+  }
+}
 </style>

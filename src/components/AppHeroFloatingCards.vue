@@ -71,4 +71,9 @@
 .innovation-card .description {
   font-size: 14px;
 }
+@media (max-width: 992px) {
+  .floating-card {
+    display: none;
+  }
+}
 </style>

@@ -27,4 +27,11 @@ const {
 .description {
   max-width: 370px;
 }
+@media (max-width: 992px) {
+  .flex-box-between {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+}
 </style>

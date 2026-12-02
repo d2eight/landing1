@@ -115,3 +115,70 @@ ul {
     background-color: #FFFFFF0D;
     backdrop-filter: blur(60px);
 }
+
+@media (max-width: 1200px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .title {
+        font-size: 60px;
+    }
+
+    .main-container {
+        padding: 160px 0 200px 0;
+    }
+
+    .content-wrapper section {
+        margin-bottom: 150px;
+    }
+
+    .app-main-header {
+        margin-bottom: 100px;
+    }
+}
+
+@media (max-width: 992px) {
+    .title {
+        font-size: 48px;
+    }
+
+    .uppercase-title {
+        font-size: 24px;
+    }
+
+    .app-main-header {
+        margin-bottom: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 36px;
+    }
+
+    .content-wrapper {
+        padding: 0 20px;
+    }
+
+    .hero-container {
+        padding: 180px 0 60px 0;
+    }
+
+    .main-container {
+        padding: 120px 0;
+    }
+
+    .content-wrapper section {
+        margin-bottom: 100px;
+    }
+
+    .default-card {
+        padding: 30px;
+    }
+
+    .number-title {
+        font-size: 32px;
+    }
+}

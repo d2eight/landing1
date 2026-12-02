@@ -37,4 +37,11 @@ const props = withDefaults(
   padding: 50px 55px;
   border-radius: 30px;
 }
+@media (max-width: 576px) {
+  .app-blurred-card {
+    width: auto;
+    gap: 30px;
+    padding: 30px;
+  }
+}
 </style>

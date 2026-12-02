@@ -104,6 +104,7 @@ const activeIndex = ref(0);
 }
 .tabs-content {
   flex: 1;
+  min-width: 0;
   margin-left: 120px;
 }
 .tabs-content .open {
@@ -116,6 +117,11 @@ const activeIndex = ref(0);
   align-items: stretch;
   gap: 75px;
 }
+.tab-item img {
+  flex: 1;
+  min-width: 0;
+  object-fit: cover;
+}
 .tab-image img {
   position: absolute;
   inset: 0;
@@ -124,7 +130,7 @@ const activeIndex = ref(0);
   object-fit: cover;
 }
 .tab-info {
-  max-width: 380px;
+  flex: 0 1 380px;
   align-items: flex-start;
 }
 .tab-info .small-title {
@@ -139,5 +145,42 @@ const activeIndex = ref(0);
   height: 70px;
   border-radius: 100px;
   background: #c4c4c4;
+}
+@media (max-width: 1200px) {
+  .tabs-content {
+    margin-left: 60px;
+  }
+  .tab-item {
+    gap: 40px;
+  }
+}
+@media (max-width: 992px) {
+  .app-blog-tabs {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .tabs-nav li {
+    margin-bottom: 0;
+  }
+  .tabs-content {
+    width: 100%;
+    margin-left: 0;
+  }
+  .tab-item {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .tab-item img {
+    border-radius: 30px;
+  }
+  .tab-info {
+    flex-basis: auto;
+    gap: 40px;
+  }
 }
 </style>

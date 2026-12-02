@@ -44,4 +44,35 @@ import AppCardList from './AppCardList.vue';
   max-width: 400px;
   margin-bottom: 80px;
 }
+@media (max-width: 1200px) {
+  .about-section-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+  .default-card {
+    max-width: none;
+  }
+  .about-section-main > img {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+}
+@media (max-width: 992px) {
+  .about-section-main {
+    grid-template-columns: 1fr;
+  }
+  .default-card .card-top {
+    margin-bottom: 40px;
+  }
+  .default-card .description {
+    margin-bottom: 40px;
+  }
+  .about-section-center {
+    padding-top: 0;
+  }
+  .uppercase-title {
+    margin-bottom: 40px;
+  }
+}
 </style>

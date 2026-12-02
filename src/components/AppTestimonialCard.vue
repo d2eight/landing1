@@ -69,4 +69,9 @@ const {
 .comments {
   gap: 10px;
 }
+@media (max-width: 576px) {
+  .app-testimonial-card {
+    padding: 30px;
+  }
+}
 </style>

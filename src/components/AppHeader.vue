@@ -83,4 +83,21 @@ nav a.active {
 .nav-separator {
   color: #ffffffb2;
 }
+@media (max-width: 768px) {
+  .app-header {
+    top: 15px;
+  }
+  .app-header-container {
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    padding: 15px 20px;
+  }
+  nav ul,
+  nav li {
+    gap: 20px;
+  }
+  .nav-separator {
+    display: none;
+  }
+}
 </style>

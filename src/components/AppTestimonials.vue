@@ -74,4 +74,13 @@ const props = withDefaults(
 .testimonials-list .app-testimonial-card {
   flex: 1;
 }
+@media (max-width: 992px) {
+  .app-testimonials .title {
+    margin-bottom: 60px;
+  }
+  .testimonials-list {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
 </style>

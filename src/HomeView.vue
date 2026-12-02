@@ -4,8 +4,8 @@ import AppAboutSection from './components/AppAboutSection.vue';
 import AppServiceSlider from './components/AppServiceSlider.vue';
 import AppBlogTabs from './components/AppBlogTabs.vue';
 import AppTestimonials from './components/AppTestimonials.vue';
-import AppHomeTab from './components/AppHomeTab.vue';
 import AppHeroSection from './components/AppHeroSection.vue';
+import AppHomeTabs from './components/AppHomeTabs.vue';
 </script>
 <template>
   <section id="hero">
@@ -17,7 +17,7 @@ import AppHeroSection from './components/AppHeroSection.vue';
         <section id="home">
           <div class="home-container">
             <AppMainHeader />
-            <!--            <AppHomeTab />-->
+            <AppHomeTabs />
           </div>
         </section>
         <section id="about">
