@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import AppLearnMore from './AppLearnMore.vue';
+import AppAuthor from './AppAuthor.vue';
 
 interface Item {
   label: string;
@@ -74,10 +75,10 @@ const activeIndex = ref(0);
             </div>
             <div class="author flex-box-default">
               <div class="author-avatar" />
-              <div class="flex-box-col">
-                <span class="author-name">{{ item.authorName }}</span>
-                <span class="description">{{ item.authorRole }}</span>
-              </div>
+              <AppAuthor>
+                <template #name>{{ item.authorName }}</template>
+                <template #position>{{ item.authorRole }}</template>
+              </AppAuthor>
             </div>
           </div>
         </div>
@@ -133,16 +134,10 @@ const activeIndex = ref(0);
 .author {
   gap: 30px;
 }
-.author .flex-box-col {
-  align-items: flex-start;
-}
 .author-avatar {
   width: 70px;
   height: 70px;
   border-radius: 100px;
   background: #c4c4c4;
-}
-.author-name {
-  font-size: 18px;
 }
 </style>

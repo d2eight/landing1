@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { MessageSquare, Star } from '@lucide/vue';
+import AppAuthor from './AppAuthor.vue';
 
 const {
   text,
@@ -31,10 +32,10 @@ const {
       <div class="author flex-box-default">
         <img v-if="avatar" class="author-avatar" :src="avatar" :alt="name" />
         <div v-else class="author-avatar" />
-        <div class="flex-box-col">
-          <span class="author-name">{{ name }}</span>
-          <span class="description">{{ position }}</span>
-        </div>
+        <AppAuthor>
+          <template #name>{{ name }}</template>
+          <template #position>{{ position }}</template>
+        </AppAuthor>
       </div>
       <div class="comments flex-box-default">
         <span class="description">{{ comments }}</span>
@@ -64,18 +65,12 @@ const {
 .author {
   gap: 20px;
 }
-.author .flex-box-col {
-  align-items: flex-start;
-}
 .author-avatar {
   width: 50px;
   height: 50px;
   border-radius: 100px;
   background: #c4c4c4;
   object-fit: cover;
-}
-.author-name {
-  font-size: 18px;
 }
 .comments {
   gap: 10px;
