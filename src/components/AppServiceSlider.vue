@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { ChevronLeft, ChevronRight } from '@lucide/vue';
+import marketIcon from '../assets/market.svg';
+import codeIcon from '../assets/code.svg';
+import branchIcon from '../assets/branch.svg';
 
 interface Item {
   title: string;
   description: string;
-  icon?: string;
+  icon: string;
 }
 const props = withDefaults(
   defineProps<{
@@ -20,31 +23,37 @@ const props = withDefaults(
         title: 'Market Research',
         description:
           'Provide in-depth insights into industry trends and customer behavior.',
+        icon: marketIcon,
       },
       {
         title: 'Custom Software',
         description:
           'Design and develop innovative software solutions tailored to specific.',
+        icon: codeIcon,
       },
       {
         title: 'Digital Marketing',
         description:
           'Create impactful branding strategies and marketing campaigns.',
+        icon: branchIcon,
       },
       {
         title: 'Market Research 2',
         description:
           'Provide in-depth insights into industry trends and customer behavior.',
+        icon: marketIcon,
       },
       {
         title: 'Custom Software 2',
         description:
           'Design and develop innovative software solutions tailored to specific.',
+        icon: codeIcon,
       },
       {
         title: 'Digital Marketing 2',
         description:
           'Create impactful branding strategies and marketing campaigns.',
+        icon: branchIcon,
       },
     ],
     visibleCount: 3,
@@ -98,7 +107,7 @@ const next = () => {
           class="slider-card default-card flex-box-col"
         >
           <div class="card-icon flex-box-col">
-            <img :src="item.icon" :alt="item.title" />
+            <img :src="item.icon" alt="Icon" />
           </div>
           <span class="small-title">{{ item.title }}</span>
           <p class="description">
